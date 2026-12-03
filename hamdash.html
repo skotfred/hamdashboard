@@ -95,7 +95,6 @@ db   8D    88       88    88booo. 88.     db   8D
         margin-left: 1%;
         justify-content: center;
         align-items: center;
-        -ms-zoom: 1;
         -moz-transform: scale(1);
         -moz-transform-origin: 0 0;
         -o-transform: scale(1);
@@ -1352,7 +1351,7 @@ var tileDelay = ${JSON.stringify(
 
       // This function shows the larger images when double click to enlarge
       function larger(event) {
-        var targetElement = event.target || event.srcElement;
+        var targetElement = event.target;
         if (largeShow == 1) {
           // Start refreshes
           setRot();
@@ -1385,7 +1384,7 @@ var tileDelay = ${JSON.stringify(
       // Manually rotate images
       function rotate(event) {
         event.preventDefault();
-        var targetElement = event.target || event.srcElement;
+        var targetElement = event.target;
         if (largeShow == 1) {
           i = largeIdx;
         } else {
